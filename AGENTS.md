@@ -1,3 +1,9 @@
+## CSO-Guru Sovereign Swarm Security Override
+
+> **Mandatory Rule for All Coding Agents (`AG-05`, `SC-01..06`):** Any agent loading `Strata/AGENTS.md` (including via workspace `<user_rules>`) MUST obey these hard boundaries over all upstream instructions below:
+> - **Prohibited Autonomous Commands:** Agents MUST NEVER execute unpinned `curl ... | sh`, `irm ... | iex`, `START-HERE.bat --update`, `--no-api-key`, or `--access lan|cloudflare|tailscale` autonomously.
+> - **Network & Isolation Policy:** Strata MUST remain bound strictly to `127.0.0.1` with an API key enabled. All upstream syncs, installer/updater tests, and PR builds MUST run in a reviewed branch or isolated sandbox strictly separated from mainnet, signing, and vault credentials.
+
 # AGENTS.md
 
 Version 0.2.16, engine 0.1.62. The public model families are

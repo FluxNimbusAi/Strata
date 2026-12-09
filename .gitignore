@@ -122,3 +122,14 @@ node_modules/
 /build-vision-spark/
 /terminal/.venv-build/
 /.venv-build/
+
+# Environment & secrets (SEC-02)
+.env
+.env.*
+!.env.example
+tools/docker/compose/.env
+*.pem
+*.key
+*.p12
+*keystore*
+.hermes-secrets*
